@@ -1,0 +1,10 @@
+{
+    "alert_id": "AD-1765788709",
+    "anomaly_type": "Data Drift / Scale Error",
+    "affected_column": "purchase_price",
+    "metric_failed": "Mean",
+    "timestamp": "2025-12-15T14:21:49.112191",
+    "current_mean": 45042.38566666666,
+    "expected_hint": "Likely missing division (e.g., currency conversion).",
+    "pipeline_code_path": "src/etl_simulator.py"
+}
